@@ -3,7 +3,7 @@
 
 - 📫 How to reach me **ochungchheng@gmail.com**
 
-- ⚡ Fun fact **Write code for cafe**
+- ⚡ Fun fact **Write code for coffee**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
